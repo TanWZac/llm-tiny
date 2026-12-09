@@ -1,0 +1,61 @@
+{
+  "config": {
+    "data": {
+      "license": "cdla-sharing-1.0",
+      "repository": "roneneldan/TinyStories",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+      "split_seed": 42,
+      "train_file": "TinyStories-train.txt",
+      "validation_file": "TinyStories-valid.txt",
+      "validation_fraction": 0.5
+    },
+    "tokenizer": {
+      "min_frequency": 2,
+      "vocab_size": 8192
+    }
+  },
+  "cross_split_overlap_after_deduplication": 0,
+  "deduplication": "NFC + collapsed whitespace, case-sensitive; heldout takes priority",
+  "dropped": {
+    "heldout_duplicates": 1,
+    "train_duplicates": 1,
+    "train_heldout_overlap": 1
+  },
+  "files": {
+    "test.jsonl": {
+      "sha256": "cde37fa2265914ae15309369ef80538a7f30fe3d5668a2c79635a2a2eed38378"
+    },
+    "train.jsonl": {
+      "sha256": "bd1a3f3daf0d3725854043593c9756fff2cc142e7ff641e7afc8f76c89470c45"
+    },
+    "validation.jsonl": {
+      "sha256": "e2033a14fb0379a3364c711de0a5dca949e6e5548b30ac6615fde9dbc7cb1121"
+    }
+  },
+  "schema_version": 1,
+  "software": {
+    "llm-tiny": "0.1.0",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pytest": "9.2.0",
+    "python": "3.12.3",
+    "tokenizers": "0.22.2",
+    "torch": null
+  },
+  "source": {
+    "files": {
+      "TinyStories-train.txt": {
+        "sha256": "d9ddb546f87fdc7fb93e1f9c2ff09fa3d9d6f18cc0d2d7f9d55285e7969a7095"
+      },
+      "TinyStories-valid.txt": {
+        "sha256": "6a98a094a616e790ff2bb00b074b6d6664b59c2f68a4a30b7624ecc5b7390f67"
+      }
+    },
+    "kind": "local"
+  },
+  "split_method": "sha256(seed:normalized_story_sha256); official validation split only",
+  "story_counts": {
+    "test": 8,
+    "train": 6,
+    "validation": 4
+  }
+}

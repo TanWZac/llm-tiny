@@ -1,0 +1,27 @@
+{
+  "actual_vocab_size": 296,
+  "config": {
+    "min_frequency": 2,
+    "vocab_size": 8192
+  },
+  "data_manifest_sha256": "0a0e25b1734ff7c51eb0b0901e2bd9ed07aed4279d3812ef6f21e7bd4d1043a6",
+  "normalization": "NFC",
+  "schema_version": 1,
+  "software": {
+    "llm-tiny": "0.1.0",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pytest": "9.2.0",
+    "python": "3.12.3",
+    "tokenizers": "0.22.2",
+    "torch": null
+  },
+  "special_token_ids": {
+    "<|bos|>": 2,
+    "<|endoftext|>": 3,
+    "<|pad|>": 0,
+    "<|unk|>": 1
+  },
+  "story_boundary": "one EOS appended per encoded story; no automatic BOS",
+  "tokenizer_sha256": "a54ca486bba9eac643ca168fbcf934a514437788e78c1b48b7f5d8161f90232d",
+  "training_file_sha256": "bd1a3f3daf0d3725854043593c9756fff2cc142e7ff641e7afc8f76c89470c45"
+}
